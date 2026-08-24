@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musicfy</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- =========================
+         SIDEBAR
+    ========================== -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-music"></i>
+            <span>Musicfy</span>
+        </div>
+
+        <nav>
+
+            <a href="#" class="active">
+                <i class="fa-solid fa-house"></i>
+                <span>Início</span>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>Buscar</span>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-book"></i>
+                <span>Sua Biblioteca</span>
+            </a>
+
+        </nav>
+
+        <div class="playlist-menu">
+
+            <button>
+                <i class="fa-solid fa-plus"></i>
+                Criar Playlist
+            </button>
+
+            <button>
+                <i class="fa-solid fa-heart"></i>
+                Músicas Curtidas
+            </button>
+
+        </div>
+
+        <div class="playlists">
+
+            <h4>Playlists</h4>
+
+            <ul>
+
+                <li>🔥 Top Hits</li>
+                <li>🎧 Lo-fi</li>
+                <li>💻 Coding</li>
+                <li>🌙 Relax</li>
+                <li>🚀 Workout</li>
+                <li>🎮 Gamer</li>
+                <li>🎤 Pop</li>
+                <li>🎸 Rock</li>
+
+            </ul>
+
+        </div>
+
+    </aside>
+
+    <!-- =========================
+         CONTEÚDO
+    ========================== -->
+
+    <main class="content">
+
+        <!-- TOPO -->
+
+        <header class="topbar">
+
+            <div class="navigation">
+
+                <button>
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <button>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+            </div>
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    placeholder="O que você quer ouvir?"
+                >
+
+            </div>
+
+            <div class="user">
+
+                <img
+                src="https://i.pravatar.cc/100"
+                alt="Usuário">
+
+            </div>
+
+        </header>
+
+        <!-- BANNER -->
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <h1>Boa Noite 👋</h1>
+
+                <p>
+                    Descubra novas músicas todos os dias.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- GRID DE CARDS -->
+
+        <section class="section">
+
+            <div class="section-title">
+
+                <h2>Feito para você</h2>
+
+                <a href="#">Mostrar tudo</a>
+
+            </div>
+
+            <div class="cards">
+
+                                <!-- CARD 1 -->
+
+                <div class="card">
+
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500"
+                        alt="Playlist">
+
+                    <h3>Daily Mix 1</h3>
+
+                    <p>Pop, Rock e Indie para você.</p>
+
+                    <button class="play-btn">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+
+                </div>
+
+                <!-- CARD 2 -->
+
+                <div class="card">
+
+                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=500"
+                        alt="Playlist">
+
+                    <h3>Rock Hits</h3>
+
+                    <p>Os maiores clássicos do Rock.</p>
+
+                    <button class="play-btn">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+
+                </div>
+
+                <!-- CARD 3 -->
+
+                <div class="card">
+
+                    <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=500"
+                        alt="Playlist">
+
+                    <h3>Lo-Fi Beats</h3>
+
+                    <p>Perfeito para estudar e programar.</p>
+
+                    <button class="play-btn">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+
+                </div>
+
+                <!-- CARD 4 -->
+
+                <div class="card">
+
+                    <img src="https://images.unsplash.com/photo-1499364615650-ec38552f4f34?w=500"
+                        alt="Playlist">
+
+                    <h3>Workout</h3>
+
+                    <p>Músicas para treinar pesado.</p>
+
+                    <button class="play-btn">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+
+                </div>
+
+                <!-- CARD 5 -->
+
+                <div class="card">
+
+                    <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=500"
+                        alt="Playlist">
+
+                    <h3>Eletrônica</h3>
+
+                    <p>As melhores batidas eletrônicas.</p>
+
+                    <button class="play-btn">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+
+                </div>
+
+                <!-- CARD 6 -->
+
+                <div class="card">
+
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+                        alt="Playlist">
+
+                    <h3>Chill</h3>
+
+                    <p>Relaxe com sons calmos.</p>
+
+                    <button class="play-btn">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TOCADAS RECENTEMENTE -->
+
+        <section class="section">
+
+            <div class="section-title">
+
+                <h2>Tocadas Recentemente</h2>
+
+                <a href="#">Mostrar tudo</a>
+
+            </div>
+
+            <div class="cards">
+
+                <div class="card small">
+
+                    <img src="https://images.unsplash.com/photo-1487180144351-b8472da7d491?w=500">
+
+                    <h3>Imagine Dragons</h3>
+
+                    <p>Artist</p>
+
+                </div>
+
+                <div class="card small">
+
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500">
+
+                    <h3>Billie Eilish</h3>
+
+                    <p>Artist</p>
+
+                </div>
+
+                <div class="card small">
+
+                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=500">
+
+                    <h3>The Weeknd</h3>
+
+                    <p>Artist</p>
+
+                </div>
+
+                <div class="card small">
+
+                    <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=500">
+
+                    <h3>Alan Walker</h3>
+
+                    <p>Artist</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ARTISTAS POPULARES -->
+
+        <section class="section">
+
+            <div class="section-title">
+
+                <h2>Artistas Populares</h2>
+
+                <a href="#">Mostrar tudo</a>
+
+            </div>
+
+            <div class="artists">
+
+                                <!-- Artista -->
+
+                <div class="artist">
+
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400"
+                        alt="Artista">
+
+                    <h3>Bruno Mars</h3>
+                    <p>Artista</p>
+
+                </div>
+
+                <div class="artist">
+
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400"
+                        alt="Artista">
+
+                    <h3>Taylor Swift</h3>
+                    <p>Artista</p>
+
+                </div>
+
+                <div class="artist">
+
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400"
+                        alt="Artista">
+
+                    <h3>Ed Sheeran</h3>
+                    <p>Artista</p>
+
+                </div>
+
+                <div class="artist">
+
+                    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400"
+                        alt="Artista">
+
+                    <h3>Ariana Grande</h3>
+                    <p>Artista</p>
+
+                </div>
+
+                <div class="artist">
+
+                    <img src="https://images.unsplash.com/photo-1504593811423-6dd665756598?w=400"
+                        alt="Artista">
+
+                    <h3>The Weeknd</h3>
+                    <p>Artista</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- ===========================
+      PLAYER INFERIOR
+============================ -->
+
+<footer class="player">
+
+    <div class="music-info">
+
+        <img
+            src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=200"
+            alt="Capa">
+
+        <div>
+
+            <h4>Blinding Lights</h4>
+            <span>The Weeknd</span>
+
+        </div>
+
+        <i class="fa-regular fa-heart"></i>
+
+    </div>
+
+    <div class="player-center">
+
+        <div class="controls">
+
+            <button>
+                <i class="fa-solid fa-shuffle"></i>
+            </button>
+
+            <button>
+                <i class="fa-solid fa-backward-step"></i>
+            </button>
+
+            <button class="play">
+
+                <i class="fa-solid fa-play"></i>
+
+            </button>
+
+            <button>
+                <i class="fa-solid fa-forward-step"></i>
+            </button>
+
+            <button>
+                <i class="fa-solid fa-repeat"></i>
+            </button>
+
+        </div>
+
+        <div class="progress">
+
+            <span>0:35</span>
+
+            <input
+                type="range"
+                min="0"
+                max="100"
+                value="30">
+
+            <span>3:45</span>
+
+        </div>
+
+    </div>
+
+    <div class="player-right">
+
+        <i class="fa-solid fa-microphone"></i>
+
+        <i class="fa-solid fa-list"></i>
+
+        <i class="fa-solid fa-computer"></i>
+
+        <i class="fa-solid fa-volume-high"></i>
+
+        <input
+            type="range"
+            min="0"
+            max="100"
+            value="80">
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+<audio id="audio"></audio>
+
+</body>
+</html>

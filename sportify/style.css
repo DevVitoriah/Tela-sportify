@@ -1,0 +1,1708 @@
+/* ============================
+   GOOGLE FONTS
+============================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+/* ============================
+   RESET
+============================ */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:#121212;
+    color:#fff;
+    overflow:hidden;
+}
+
+img{
+    display:block;
+    max-width:100%;
+}
+
+button{
+    border:none;
+    outline:none;
+    cursor:pointer;
+    font-family:inherit;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+/* ============================
+   SCROLLBAR
+============================ */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#181818;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#444;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#666;
+}
+
+/* ============================
+   VARIÁVEIS
+============================ */
+
+:root{
+
+    --green:#1db954;
+    --green-hover:#1ed760;
+
+    --black:#121212;
+    --dark:#181818;
+    --card:#202020;
+    --border:#2b2b2b;
+
+    --text:#ffffff;
+    --text2:#b3b3b3;
+
+    --shadow:0 10px 30px rgba(0,0,0,.4);
+
+    --radius:14px;
+
+}
+
+/* ============================
+   APP
+============================ */
+
+.app{
+
+    display:grid;
+
+    grid-template-columns:260px 1fr;
+
+    height:100vh;
+
+}
+
+/* ============================
+   SIDEBAR
+============================ */
+
+.sidebar{
+
+    background:#000;
+
+    padding:24px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+
+    border-right:1px solid #1f1f1f;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:28px;
+
+    font-weight:800;
+
+    color:var(--green);
+
+}
+
+.logo i{
+
+    font-size:34px;
+
+}
+
+/* MENU */
+
+.sidebar nav{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+.sidebar nav a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:14px 16px;
+
+    border-radius:10px;
+
+    color:#b3b3b3;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.sidebar nav a:hover{
+
+    background:#181818;
+
+    color:#fff;
+
+}
+
+.sidebar nav .active{
+
+    background:#202020;
+
+    color:#fff;
+
+}
+
+.sidebar nav i{
+
+    width:22px;
+
+    font-size:20px;
+
+}
+
+/* PLAYLIST MENU */
+
+.playlist-menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.playlist-menu button{
+
+    background:#181818;
+
+    color:#fff;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+.playlist-menu button:hover{
+
+    background:#262626;
+
+    transform:translateY(-2px);
+
+}
+
+.playlist-menu i{
+
+    margin-right:8px;
+
+}
+
+/* PLAYLISTS */
+
+.playlists{
+
+    overflow:auto;
+
+    flex:1;
+
+}
+
+.playlists h4{
+
+    margin-bottom:16px;
+
+    color:#b3b3b3;
+
+}
+
+.playlists li{
+
+    padding:10px 5px;
+
+    color:#b3b3b3;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    border-radius:8px;
+
+}
+
+.playlists li:hover{
+
+    color:#fff;
+
+    background:#181818;
+
+    padding-left:12px;
+
+}
+
+/* ============================
+   CONTENT
+============================ */
+
+.content{
+
+    background:#121212;
+
+    overflow-y:auto;
+
+    padding:30px;
+
+}
+
+/* ============================
+   TOPBAR
+============================ */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    margin-bottom:40px;
+
+}
+
+.navigation{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.navigation button{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    background:#000;
+
+    color:#fff;
+
+    transition:.3s;
+
+}
+
+.navigation button:hover{
+
+    background:#303030;
+
+}
+
+.search-box{
+
+    flex:1;
+
+    max-width:520px;
+
+    background:#242424;
+
+    border-radius:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:0 20px;
+
+    height:48px;
+
+}
+
+.search-box i{
+
+    color:#b3b3b3;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+    border:none;
+
+    background:transparent;
+
+    color:#fff;
+
+    font-size:15px;
+
+    outline:none;
+
+}
+
+.search-box input::placeholder{
+
+    color:#b3b3b3;
+
+}
+
+.user img{
+
+    width:46px;
+
+    height:46px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:2px solid #1db954;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.user img:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ============================
+   HERO
+============================ */
+
+.hero{
+    background:linear-gradient(135deg,#1db954,#191414);
+    border-radius:20px;
+    padding:50px;
+    margin-bottom:40px;
+    box-shadow:var(--shadow);
+}
+
+.hero h1{
+    font-size:42px;
+    font-weight:800;
+    margin-bottom:12px;
+}
+
+.hero p{
+    color:#e5e5e5;
+    font-size:17px;
+}
+
+/* ============================
+   SEÇÕES
+============================ */
+
+.section{
+    margin-bottom:45px;
+}
+
+.section-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.section-title h2{
+    font-size:28px;
+    font-weight:700;
+}
+
+.section-title a{
+    color:var(--text2);
+    font-size:14px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.section-title a:hover{
+    color:#fff;
+    text-decoration:underline;
+}
+
+/* ============================
+   GRID DE CARDS
+============================ */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    gap:22px;
+}
+
+/* ============================
+   CARD
+============================ */
+
+.card{
+
+    background:var(--card);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+    border:1px solid transparent;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    background:#2b2b2b;
+
+    border-color:#3d3d3d;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.45);
+
+}
+
+.card img{
+
+    width:100%;
+
+    aspect-ratio:1;
+
+    object-fit:cover;
+
+    border-radius:14px;
+
+    margin-bottom:18px;
+
+}
+
+.card h3{
+
+    font-size:18px;
+
+    margin-bottom:8px;
+
+}
+
+.card p{
+
+    color:var(--text2);
+
+    line-height:1.5;
+
+    font-size:14px;
+
+}
+
+/* ============================
+   PLAY BUTTON
+============================ */
+
+.play-btn{
+
+    position:absolute;
+
+    right:18px;
+
+    bottom:90px;
+
+    width:56px;
+
+    height:56px;
+
+    border-radius:50%;
+
+    background:var(--green);
+
+    color:#000;
+
+    font-size:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    transform:translateY(20px);
+
+    transition:.35s;
+
+    box-shadow:0 15px 25px rgba(0,0,0,.4);
+
+}
+
+.card:hover .play-btn{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+.play-btn:hover{
+
+    background:var(--green-hover);
+
+    transform:scale(1.1);
+
+}
+
+/* ============================
+   CARDS PEQUENOS
+============================ */
+
+.card.small{
+
+    padding:15px;
+
+}
+
+.card.small img{
+
+    aspect-ratio:1;
+
+}
+
+.card.small h3{
+
+    font-size:17px;
+
+}
+
+.card.small p{
+
+    font-size:13px;
+
+}
+
+/* ============================
+   ARTISTAS
+============================ */
+
+.artists{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+
+    gap:25px;
+
+}
+
+.artist{
+
+    background:var(--card);
+
+    padding:20px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.artist:hover{
+
+    background:#2c2c2c;
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow);
+
+}
+
+.artist img{
+
+    width:140px;
+
+    height:140px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    margin:auto;
+
+    margin-bottom:18px;
+
+    transition:.35s;
+
+}
+
+.artist:hover img{
+
+    transform:scale(1.05);
+
+}
+
+.artist h3{
+
+    margin-bottom:8px;
+
+    font-size:18px;
+
+}
+
+.artist p{
+
+    color:var(--text2);
+
+    font-size:14px;
+
+}
+
+/* ============================
+   PLAYER
+============================ */
+
+.player{
+
+    position:fixed;
+
+    left:0;
+
+    bottom:0;
+
+    width:100%;
+
+    height:90px;
+
+    background:#181818;
+
+    border-top:1px solid #2b2b2b;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 20px;
+
+    z-index:999;
+
+}
+
+/* ============================
+   INFO DA MÚSICA
+============================ */
+
+.music-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    width:300px;
+
+}
+
+.music-info img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:8px;
+
+    object-fit:cover;
+
+}
+
+.music-info h4{
+
+    font-size:15px;
+
+    margin-bottom:4px;
+
+}
+
+.music-info span{
+
+    color:var(--text2);
+
+    font-size:13px;
+
+}
+
+.music-info i{
+
+    margin-left:auto;
+
+    color:var(--text2);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.music-info i:hover{
+
+    color:var(--green);
+
+}
+
+/* ============================
+   PLAYER CENTRAL
+============================ */
+
+.player-center{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:10px;
+
+    flex:1;
+
+}
+
+.controls{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.controls button{
+
+    background:none;
+
+    color:#b3b3b3;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.controls button:hover{
+
+    color:#fff;
+
+}
+
+.controls .play{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    color:#000;
+
+    font-size:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.controls .play:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ============================
+   PROGRESSO
+============================ */
+
+.progress{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    width:100%;
+
+    max-width:650px;
+
+}
+
+.progress span{
+
+    font-size:12px;
+
+    color:#b3b3b3;
+
+}
+
+.progress input{
+
+    flex:1;
+
+    accent-color:var(--green);
+
+}
+
+/* ============================
+   LADO DIREITO
+============================ */
+
+.player-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    width:300px;
+
+    justify-content:flex-end;
+
+}
+
+.player-right i{
+
+    color:#b3b3b3;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.player-right i:hover{
+
+    color:#fff;
+
+}
+
+.player-right input{
+
+    width:110px;
+
+    accent-color:var(--green);
+
+}
+
+/* ============================
+   INPUT RANGE
+============================ */
+
+input[type="range"]{
+
+    cursor:pointer;
+
+}
+
+/* ============================
+   ANIMAÇÕES
+============================ */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hero,
+.card,
+.artist{
+
+    animation:fadeUp .7s ease;
+
+}
+
+/* ============================
+   RESPONSIVO TABLET
+============================ */
+
+@media(max-width:1024px){
+
+.app{
+
+    grid-template-columns:90px 1fr;
+
+}
+
+.sidebar{
+
+    padding:20px 10px;
+
+}
+
+.logo span,
+.sidebar nav span,
+.playlist-menu button,
+.playlists{
+
+    display:none;
+
+}
+
+.logo{
+
+    justify-content:center;
+
+}
+
+.sidebar nav a{
+
+    justify-content:center;
+
+}
+
+.player-right{
+
+    display:none;
+
+}
+
+}
+
+/* ============================
+   RESPONSIVO CELULAR
+============================ */
+
+@media(max-width:768px){
+
+body{
+
+    overflow:auto;
+
+}
+
+.app{
+
+    grid-template-columns:1fr;
+
+}
+
+.sidebar{
+
+    display:none;
+
+}
+
+.content{
+
+    padding:20px;
+
+    padding-bottom:130px;
+
+}
+
+.topbar{
+
+    flex-wrap:wrap;
+
+}
+
+.navigation{
+
+    display:none;
+
+}
+
+.search-box{
+
+    max-width:100%;
+
+}
+
+.hero{
+
+    padding:30px;
+
+}
+
+.hero h1{
+
+    font-size:30px;
+
+}
+
+.cards{
+
+    grid-template-columns:repeat(auto-fill,minmax(170px,1fr));
+
+}
+
+.artists{
+
+    grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+
+}
+
+.player{
+
+    height:auto;
+
+    padding:15px;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.music-info{
+
+    width:100%;
+
+}
+
+.player-center{
+
+    width:100%;
+
+}
+
+.progress{
+
+    max-width:100%;
+
+}
+
+}
+
+/* ============================
+   TELAS MUITO PEQUENAS
+============================ */
+
+@media(max-width:480px){
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+.artists{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.hero h1{
+
+    font-size:24px;
+
+}
+
+.hero p{
+
+    font-size:14px;
+
+}
+
+.music-info img{
+
+    width:50px;
+
+    height:50px;
+
+}
+
+.controls{
+
+    gap:12px;
+
+}
+
+.controls .play{
+
+    width:40px;
+
+    height:40px;
+
+}
+
+}
+
+/* ============================
+   PLAYER
+============================ */
+
+.player{
+
+    position:fixed;
+
+    left:0;
+
+    bottom:0;
+
+    width:100%;
+
+    height:90px;
+
+    background:#181818;
+
+    border-top:1px solid #2b2b2b;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 20px;
+
+    z-index:999;
+
+}
+
+/* ============================
+   INFO DA MÚSICA
+============================ */
+
+.music-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    width:300px;
+
+}
+
+.music-info img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:8px;
+
+    object-fit:cover;
+
+}
+
+.music-info h4{
+
+    font-size:15px;
+
+    margin-bottom:4px;
+
+}
+
+.music-info span{
+
+    color:var(--text2);
+
+    font-size:13px;
+
+}
+
+.music-info i{
+
+    margin-left:auto;
+
+    color:var(--text2);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.music-info i:hover{
+
+    color:var(--green);
+
+}
+
+/* ============================
+   PLAYER CENTRAL
+============================ */
+
+.player-center{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:10px;
+
+    flex:1;
+
+}
+
+.controls{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.controls button{
+
+    background:none;
+
+    color:#b3b3b3;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.controls button:hover{
+
+    color:#fff;
+
+}
+
+.controls .play{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    color:#000;
+
+    font-size:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.controls .play:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ============================
+   PROGRESSO
+============================ */
+
+.progress{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    width:100%;
+
+    max-width:650px;
+
+}
+
+.progress span{
+
+    font-size:12px;
+
+    color:#b3b3b3;
+
+}
+
+.progress input{
+
+    flex:1;
+
+    accent-color:var(--green);
+
+}
+
+/* ============================
+   LADO DIREITO
+============================ */
+
+.player-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    width:300px;
+
+    justify-content:flex-end;
+
+}
+
+.player-right i{
+
+    color:#b3b3b3;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.player-right i:hover{
+
+    color:#fff;
+
+}
+
+.player-right input{
+
+    width:110px;
+
+    accent-color:var(--green);
+
+}
+
+/* ============================
+   INPUT RANGE
+============================ */
+
+input[type="range"]{
+
+    cursor:pointer;
+
+}
+
+/* ============================
+   ANIMAÇÕES
+============================ */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hero,
+.card,
+.artist{
+
+    animation:fadeUp .7s ease;
+
+}
+
+/* ============================
+   RESPONSIVO TABLET
+============================ */
+
+@media(max-width:1024px){
+
+.app{
+
+    grid-template-columns:90px 1fr;
+
+}
+
+.sidebar{
+
+    padding:20px 10px;
+
+}
+
+.logo span,
+.sidebar nav span,
+.playlist-menu button,
+.playlists{
+
+    display:none;
+
+}
+
+.logo{
+
+    justify-content:center;
+
+}
+
+.sidebar nav a{
+
+    justify-content:center;
+
+}
+
+.player-right{
+
+    display:none;
+
+}
+
+}
+
+/* ============================
+   RESPONSIVO CELULAR
+============================ */
+
+@media(max-width:768px){
+
+body{
+
+    overflow:auto;
+
+}
+
+.app{
+
+    grid-template-columns:1fr;
+
+}
+
+.sidebar{
+
+    display:none;
+
+}
+
+.content{
+
+    padding:20px;
+
+    padding-bottom:130px;
+
+}
+
+.topbar{
+
+    flex-wrap:wrap;
+
+}
+
+.navigation{
+
+    display:none;
+
+}
+
+.search-box{
+
+    max-width:100%;
+
+}
+
+.hero{
+
+    padding:30px;
+
+}
+
+.hero h1{
+
+    font-size:30px;
+
+}
+
+.cards{
+
+    grid-template-columns:repeat(auto-fill,minmax(170px,1fr));
+
+}
+
+.artists{
+
+    grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+
+}
+
+.player{
+
+    height:auto;
+
+    padding:15px;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.music-info{
+
+    width:100%;
+
+}
+
+.player-center{
+
+    width:100%;
+
+}
+
+.progress{
+
+    max-width:100%;
+
+}
+
+}
+
+/* ============================
+   TELAS MUITO PEQUENAS
+============================ */
+
+@media(max-width:480px){
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+.artists{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.hero h1{
+
+    font-size:24px;
+
+}
+
+.hero p{
+
+    font-size:14px;
+
+}
+
+.music-info img{
+
+    width:50px;
+
+    height:50px;
+
+}
+
+.controls{
+
+    gap:12px;
+
+}
+
+.controls .play{
+
+    width:40px;
+
+    height:40px;
+
+}
+
+}
